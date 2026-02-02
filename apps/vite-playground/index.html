@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>evlog Vite Playground</title>
+    <style>
+      body {
+        font-family: system-ui, -apple-system, sans-serif;
+        max-width: 600px;
+        margin: 2rem auto;
+        padding: 0 1rem;
+      }
+      button {
+        padding: 0.5rem 1rem;
+        margin: 0.25rem;
+        cursor: pointer;
+      }
+      .buttons {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin-top: 1rem;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>evlog Vite Playground</h1>
+    <p>Open DevTools console to see logs</p>
+    <div class="buttons">
+      <button id="info">log.info()</button>
+      <button id="warn">log.warn()</button>
+      <button id="error">log.error()</button>
+      <button id="debug">log.debug()</button>
+      <button id="wide">Wide Event</button>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
