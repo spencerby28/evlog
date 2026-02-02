@@ -42,6 +42,10 @@
     "./runtime/client/log": {
       "types": "./dist/runtime/client/log.d.mts",
       "import": "./dist/runtime/client/log.mjs"
+    },
+    "./sveltekit": {
+      "types": "./dist/sveltekit/index.d.mts",
+      "import": "./dist/sveltekit/index.mjs"
     }
   },
   "main": "./dist/index.mjs",
@@ -59,6 +63,9 @@
       ],
       "vite": [
         "./dist/vite/plugin.d.mts"
+      ],
+      "sveltekit": [
+        "./dist/sveltekit/index.d.mts"
       ]
     }
   },
@@ -93,12 +100,16 @@
     "unbuild": "^3.6.1"
   },
   "peerDependencies": {
+    "@sveltejs/kit": "^2.0.0",
     "h3": "^1.15.5",
     "nitropack": "^2.13.1",
     "ofetch": "^1.5.1",
     "vite": "^5.0.0 || ^6.0.0"
   },
   "peerDependenciesMeta": {
+    "@sveltejs/kit": {
+      "optional": true
+    },
     "h3": {
       "optional": true
     },

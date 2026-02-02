@@ -1,0 +1,7 @@
+import { sveltekit } from '@sveltejs/kit/vite'
+import evlog from 'evlog/vite'
+import { defineConfig } from 'vite'
+
+export default defineConfig({
+  plugins: [sveltekit(), evlog({ service: 'sveltekit-playground' })],
+})

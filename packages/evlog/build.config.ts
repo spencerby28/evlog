@@ -6,6 +6,7 @@ export default defineBuildConfig({
     { input: 'src/nuxt/module', name: 'nuxt/module' },
     { input: 'src/nitro/plugin', name: 'nitro/plugin' },
     { input: 'src/vite/plugin', name: 'vite/plugin' },
+    { input: 'src/sveltekit/index', name: 'sveltekit/index' },
     { input: 'src/runtime/client/log', name: 'runtime/client/log' },
     { input: 'src/runtime/client/plugin', name: 'runtime/client/plugin' },
     { input: 'src/runtime/server/useLogger', name: 'runtime/server/useLogger' },
@@ -36,5 +37,6 @@ export default defineBuildConfig({
     'ofetch',
     'h3',
     'vite',
+    '@sveltejs/kit',
   ],
 })
